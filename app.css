@@ -199,3 +199,19 @@ dialog.expense-delete-confirm{position:fixed;inset:0;margin:auto;width:min(420px
 #expenseImportDialog #expenseDraft>p.hint{margin:0 0 18px}
 #expenseImportDialog #expenseDraft>.button{min-height:44px;border-radius:9px;font-size:15px}
 @media(max-width:620px){#expenseImportDialog .import-types{grid-template-columns:repeat(2,minmax(0,1fr))}#expenseImportDialog .unified-import-content{padding:16px}#expenseImportDialog .dialog-header{padding:16px}#expenseImportDialog .import-upload{padding:18px}#expenseImportDialog input[type=file]::file-selector-button{padding:10px;margin-right:7px}}
+
+@media (max-width: 960px) {
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    height: auto;
+  }
+  .tab {
+    min-width: 0;
+    min-height: 44px;
+    padding: 4px;
+    font-size: 12px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+}
