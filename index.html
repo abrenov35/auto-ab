@@ -6,7 +6,24 @@
   <meta name="theme-color" content="#1e3a8a">
   <title>AB Parc Auto · AB RENOV 35</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="app.css?v=32">
+  <link rel="stylesheet" href="app.css?v=33">
+  <style>
+    @media (max-width: 960px) {
+      nav.tabs[aria-label="Navigation principale"] {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        height: auto;
+      }
+      nav.tabs[aria-label="Navigation principale"] > button.tab {
+        min-width: 0;
+        min-height: 44px;
+        padding: 4px;
+        font-size: 12px;
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+      }
+    }
+  </style>
   <link rel="preload" href="expenses-core.js?v=3" as="script">
   <link rel="preload" href="expenses-report.js?v=3" as="script">
   <link rel="preload" href="expenses-allocation.js?v=1" as="script">
